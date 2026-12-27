@@ -10,7 +10,7 @@
 
 [![npm](https://img.shields.io/npm/v/dsh-plan-note?style=flat-square&logo=npm&color=4D6BFE)](https://www.npmjs.com/package/dsh-plan-note)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
-[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4D6BFE?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.4.x-4D6BFE?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![Release](https://img.shields.io/github/v/release/0-0-user/dsh-plan-note?style=flat-square&label=release)](https://github.com/0-0-user/dsh-plan-note/releases)
 
 [**快速开始**](#quick-start) · [**演示**](#demo) · [**使用**](#usage) · [**限制**](#limits) · [English](README.md)
@@ -115,7 +115,7 @@ DSH 原生的计划评审只有两个按钮：**同意** 或 **要求修改**。
 
 <img src="docs/sections/zh/06-quick-start.png" width="100%" alt="快速开始" />
 
-需要 DSH 0.2.x 的 Web 客户端。三条路选一条。
+需要 DSH 0.4.x 的 Web 客户端。三条路选一条。
 
 **npm（推荐）**
 
@@ -196,7 +196,7 @@ dsh plugin --profile <profile> add https://github.com/0-0-user/dsh-plan-note/rel
 
 <img src="docs/sections/zh/08-limits.png" width="100%" alt="兼容与限制" />
 
-- 依赖 DSH **0.2.2-rc.1** 的 `conversation.composer` 与 `sidebar.right.pane.tab`，内核升级后可能失效
+- 依赖 DSH **0.4.0-rc.1** 的 `conversation.composer` 与 `sidebar.right.pane.tab`，内核升级后可能失效；输入条接管项以优先级 `-5` 注册，优先于内置的 `ui-user-questions` 计划评审卡片（默认 `0`）
 - 只在 Web 客户端可用，没有终端界面
 - 跨加粗或链接的选区可能定位不到高亮，批注内容不会丢
 - 计划按 Markdown 渲染，批注锚定的是渲染后的文字

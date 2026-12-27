@@ -10,7 +10,7 @@ Select a passage, write a comment, send one structured review — the agent stay
 
 [![npm](https://img.shields.io/npm/v/dsh-plan-note?style=flat-square&logo=npm&color=4D6BFE)](https://www.npmjs.com/package/dsh-plan-note)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
-[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4D6BFE?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.4.x-4D6BFE?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![Release](https://img.shields.io/github/v/release/0-0-user/dsh-plan-note?style=flat-square&label=release)](https://github.com/0-0-user/dsh-plan-note/releases)
 
 [**Quick start**](#quick-start) · [**Demo**](#demo) · [**Usage**](#usage) · [**Limits**](#limits) · [中文](README.zh-CN.md)
@@ -115,7 +115,7 @@ Add as many comments as you need; the overall note at the bottom holds feedback 
 
 <img src="docs/sections/en/06-quick-start.png" width="100%" alt="Quick start" />
 
-Requires DSH 0.2.x with the web client. Pick one install path.
+Requires DSH 0.4.x with the web client. Pick one install path.
 
 **npm (recommended)**
 
@@ -196,7 +196,7 @@ Restart DSH (or hard-reload the web UI) after installing.
 
 <img src="docs/sections/en/08-limits.png" width="100%" alt="Compatibility and limits" />
 
-- Targets DSH **0.2.2-rc.1** APIs (`conversation.composer`, `sidebar.right.pane.tab`); a future kernel may change them.
+- Targets DSH **0.4.0-rc.1** APIs (`conversation.composer`, `sidebar.right.pane.tab`); a future kernel may change them. The composer entry registers at priority `-5` so it still wins over the built-in `ui-user-questions` plan-review card (default priority `0`).
 - Web client only — there is no terminal UI.
 - A selection spanning bold or links may fail to highlight; the comment itself is never lost.
 - The plan is rendered as Markdown, so annotations anchor to rendered text rather than character offsets.
